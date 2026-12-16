@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/saiyanmuse996/oneliner-tiny-holiday-20261215/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/saiyanmuse996/oneliner-tiny-holiday-20261215/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-One tiny invented holiday for today, name plus how to celebrate it. The program writes it to `/output/entry.txt`.
+A tiny holiday for today: Second-Sock Day, for the odd sock and its missing twin. The program writes it to `/output/entry.txt`.
 
 ## Run it
 

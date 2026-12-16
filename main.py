@@ -1,17 +1,23 @@
-"""Second-Sock Day: a tiny holiday for today."""
+"""A tiny holiday for today: Second-Sock Day."""
 
 import os
 
-ENTRY = ("Second-Sock Day: wear the mismatched pair on purpose, "
-         "and let one small thing today be wrong in your favour.")
+ENTRY = (
+    "Second-Sock Day: wear your odd sock proudly all day, thank the dryer "
+    "for the mystery, and give its missing twin a tiny toast."
+)
 
-def main():
-    assert 1 <= len(ENTRY) + 1 <= 140, len(ENTRY)
-    folder = "/output" if os.path.isdir("/output") else "output"
-    os.makedirs(folder, exist_ok=True)
-    with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
-    print(len(ENTRY), ENTRY)
+
+def main() -> None:
+    assert 1 <= len(ENTRY) <= 140, len(ENTRY)
+    try:
+        os.makedirs("/output", exist_ok=True)
+        with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+            handle.write(ENTRY)
+    except OSError:
+        with open("entry.txt", "w", encoding="utf-8") as handle:
+            handle.write(ENTRY)
+
 
 if __name__ == "__main__":
     main()
